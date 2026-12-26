@@ -18,7 +18,8 @@ Windows SmartScreen Warning ("Windows protected your PC")
 
 Why does this happen?
 
-  This warning appears because the executable is not digitally signed with a paid code-signing certificate. Because Windows does not recognize the publisher yet, Microsoft Defender SmartScreen shows a standard precaution for newly uploaded .exe files.
+  This warning appears because the executable is not digitally signed with a paid code-signing certificate. Because Windows does not recognize the publisher yet, Microsoft Defender SmartScreen shows a
+  standard precaution for newly uploaded .exe files.
 
 How to bypass it
 
